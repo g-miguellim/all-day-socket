@@ -3,6 +3,8 @@ data/
 *.pt
 *.pkl
 *.stl
+!data/expert_knobs_test_v2.npz
+!data/designer_v1.pt
 
 # Downloaded shape model
 OpenLimbTT
